@@ -642,7 +642,7 @@ async function importMusicItem(urlLike) {
 module.exports = {
     platform: "酷我音乐hwb",
     author: 'hwb',
-    version: "2026.10.13",
+    version: "2026.12.8",
     appVersion: ">0.4.0-alpha.0",
     srcUrl: "https://raw.githubusercontent.com/Cfu4536/handy-scripts/refs/heads/main/FreeMusic/main/kw.js",
     cacheControl: "no-store",
