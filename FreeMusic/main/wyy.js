@@ -751,7 +751,7 @@ async function searchBase(query, page, type, v1 = "") {
     return res.data || res.result;
 }
 module.exports = {
-    platform: "网易音乐",
+    platform: "网易云音乐",
     author: 'hwb',
     version: "2025.09.14",
     appVersion: ">0.4.0-alpha.0",
