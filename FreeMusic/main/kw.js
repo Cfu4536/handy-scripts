@@ -640,7 +640,7 @@ async function importMusicItem(urlLike) {
 
 // 返回函数
 module.exports = {
-    platform: "酷我音乐hwb",
+    platform: "酷我音乐",
     author: 'hwb',
     version: "2026.12.8",
     appVersion: ">0.4.0-alpha.0",
