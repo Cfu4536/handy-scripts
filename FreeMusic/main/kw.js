@@ -135,7 +135,8 @@ function formatArtistItem(_) {
 
 // 请求接口
 function R(x, z) {
-    let t, z = z || "1234567890abcdef";
+    let t;
+    z = z || "1234567890abcdef";
     if (x == "randomUUID") {
         t = [R(8), R(4), R(4), R(4), R(12)].join("-");
     } else {
@@ -641,7 +642,7 @@ async function importMusicItem(urlLike) {
 module.exports = {
     platform: "酷我音乐",
     author: 'hwb',
-    version: "2026.12.8",
+    version: "2026.12.9",
     appVersion: ">0.4.0-alpha.0",
     srcUrl: "https://raw.githubusercontent.com/ThomasBy2025/musicfree/refs/heads/main/plugins/kw.js",
     cacheControl: "no-store",
