@@ -13,7 +13,7 @@ Windows 清单的前五项指向本仓库 `FreeMusic/main/`，安卓清单的对
 | QQ音乐-hwb | [qq.js](../FreeMusic/main/qq.js) | `1.0.1` | [迟言QQ.js](https://cdn.jsdelivr.net/gh/qwerwhr/musicfree-plugins@main/迟言QQ.js) |
 | 网易云音乐-hwb | [wyy.js](../FreeMusic/main/wyy.js) | `1.0.1` | [溯音网易.js](https://cdn.jsdelivr.net/gh/qwerwhr/musicfree-plugins@main/溯音网易.js) |
 | 酷我音乐-hwb | [kw.js](../FreeMusic/main/kw.js) | `2026.10.13` | [酷我音乐Thomas.js](https://cdn.jsdelivr.net/gh/qwerwhr/musicfree-plugins@main/酷我音乐Thomas.js) |
-| 酷狗音乐-hwb | [kg.js](../FreeMusic/main/kg.js) | `2026.10.13` | [酷狗Thomas.js](https://cdn.jsdelivr.net/gh/qwerwhr/musicfree-plugins@main/酷狗Thomas.js) |
+| 酷狗音乐-hwb | [kg.js](../FreeMusic/main/kg.js) | `2026.12.9` | [酷狗Thomas.js](https://cdn.jsdelivr.net/gh/qwerwhr/musicfree-plugins@main/酷狗Thomas.js) |
 | 喜马拉雅-hwb | [xmly.js](../FreeMusic/main/xmly.js) | `0.6.3` | [喜马拉雅_竹侣.js](https://cdn.jsdelivr.net/gh/qwerwhr/musicfree-plugins@main/喜马拉雅_竹侣.js) |
 
 Windows 前五项的清单版本与本地脚本一致，脚本的 `srcUrl` 也指向本仓库，避免应用内更新覆盖本地维护内容。安卓对应项的清单版本仍为 `1.0.0`，远程脚本由 [qwerwhr/musicfree-plugins](https://github.com/qwerwhr/musicfree-plugins) 维护。

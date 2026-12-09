@@ -149,7 +149,8 @@ function formatArtistItem(_) {
 }
 // 随机返回字符串
 function R(x, z) {
-    let t, z = z || "1234567890abcdef";
+    let t;
+    z = z || "1234567890abcdef";
     if (x == "randomUUID") {
         t = [R(8), R(4), R(4), R(4), R(12)].join("-");
     } else {
@@ -876,7 +877,7 @@ async function getMusicComments(musicItem, page = 1) {
 module.exports = {
     platform: "酷狗音乐",
     author: 'hwb',
-    version: "2026.12.8",
+    version: "2026.12.9",
     appVersion: ">0.4.0-alpha.0",
     srcUrl: "https://raw.githubusercontent.com/Cfu4536/handy-scripts/refs/heads/main/FreeMusic/main/kg.js",
     cacheControl: "no-store",
